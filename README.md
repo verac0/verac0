@@ -14,6 +14,9 @@
 ![](https://streak-stats.demolab.com/?user=verac0&theme=vision-friendly-dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=verac0&theme=vision-friendly-dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
+## Socials
+<p align="left"> <a href="https://www.linkedin.com/in/vera-nur-can-b1b522272/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+
 
 ![Snake animation](https://raw.githubusercontent.com/verac0/verac0/output/github-contribution-grid-snake-dark.svg)
 
