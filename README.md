@@ -1,7 +1,7 @@
-# $\color{#FF8C00}{\textsf{Hi I'm Vera👋}}$
+# Hi I'm Vera👋
 
 
-## 💫 About Me:
+## $\color{#FF8C00}{\textsf{💫 About Me:}}$
 🎮 Game designer & coder<br>✨Powered by Java, Python, and Unity <br>
 
 
