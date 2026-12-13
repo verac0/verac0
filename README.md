@@ -1,4 +1,4 @@
-# ' $\color{#FF8C00}{\textsf{Hi I'm Vera👋}}$ '
+# $\color{#FF8C00}{\textsf{Hi I'm Vera👋}}$
 
 
 ## 💫 About Me:
