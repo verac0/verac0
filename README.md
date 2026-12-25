@@ -3,6 +3,7 @@
 
 ## $\color{#FF8C00}{\textsf{💫 About Me:}}$
 🎮 Game designer & coder<br>✨Powered by Java, Python, and Unity <br>
+💻 Software engineer stud. <br>
 
 
 ## 💻 Tech Stack:
