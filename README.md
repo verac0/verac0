@@ -3,8 +3,7 @@
 ## $\color{#FF8C00}{\textsf{💫 About Me:}}$
 🎮 Game designer & coder<br>✨Powered by Java, Python, and Unity <br>
 </> Software engineer stud. <br>
-
-
+<br>
 
 ## 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/Java-%23E34F26.svg?style=for-the-badge&logo=java&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=black) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Blender](https://img.shields.io/badge/Blender-%23E34F26.svg?style=for-the-badge&logo=Blender&logoColor=white) 
